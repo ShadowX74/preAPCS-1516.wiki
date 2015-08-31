@@ -1,1 +1,1 @@
-me gusta
+This is Xiangyu's journal.
