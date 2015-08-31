@@ -1,5 +1,5 @@
 What is hazing and why is it bad?
-Hazing is severe endangering of physical and mental health of a person, primarily involving humiliating physical tasks, in order to cause them to join a group.
+Hazing is severe endangering of physical and mental health of a person, primarily involving humiliating physical tasks, usually in order to cause them to join a group.
 
 Does hazing or bullying happen in CS? When? Why?
 Yes it does. People make haze others in order to make them join a group.
