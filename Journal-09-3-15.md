@@ -1,0 +1,3 @@
+Given what we have discussed about the steps of problem solving- what do you predict are the expectations regarding problem solving and writing programs in this class? Why?
+    
+I believe that we will be expected to use the problem solving strategies and path that we were shown, and that it should be applied to writing programs in this class. We will define our problem and analyze our data to look at the problem different ways. We will then try to find ways to brainstorm ideas, and identify how we will go about implementing the solution. We will then plan out our code with pseudo code, and execute it. Finally, we will check if it worked and refine it.
