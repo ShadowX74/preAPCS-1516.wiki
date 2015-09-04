@@ -1,0 +1,2 @@
+What algorithmic art might you make?
+I might make some fractal art that involves larger patterns on the bottom and gradually dwindling into smaller ones as they near the top right corner. It would probably be colored with a dark scheme, and be rather mysterious.
